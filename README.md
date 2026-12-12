@@ -1,110 +1,125 @@
-<div align="center">
-
 # 🌻 Sunwind · Aurelia Valley
 
-**A scenic, browser-based 3D cycling experience.**
+<p align="center">
+  <strong>A scenic browser-based 3D cycling experience built for the web.</strong>
+</p>
 
-Explore winding country roads, sunflowers, alpine lakes and the quiet villages of Aurelia Valley.
+<p align="center">
+  Explore sunflower trails, lakeside roads, windmills, and fantasy landmarks across Aurelia Valley.
+</p>
 
-![World models](docs/previews/world-models.webp)
+<p align="center">
+  <a href="https://ahmadessawii06.github.io/Sunwind/"><strong>▶ Play on GitHub Pages</strong></a>
+  ·
+  <a href="#features">Features</a>
+  ·
+  <a href="#screenshots">Screenshots</a>
+  ·
+  <a href="#controls">Controls</a>
+  ·
+  <a href="#run-locally">Run locally</a>
+</p>
 
-[**▶ Play on GitHub Pages**](https://ahmadessawii906.github.io/Sunwind/) · [Features](#features) · [Controls](#controls) · [Run locally](#run-locally)
+---
 
-</div>
-
-> The play link becomes available after GitHub Pages is enabled. The preview above is an offline rendering of the game geometry, not a gameplay screenshot.
+![Sunwind hero](docs/assets/hero-banner.png)
 
 ## Overview
 
-Sunwind is a relaxed cycling simulation set in a stylized 3D valley. Ride manually, switch to cruise control, explore the scenery with different camera angles, or enjoy a cinematic ride. The project uses a static, modular architecture with local assets and no build step.
+**Sunwind · Aurelia Valley** is a static 3D cycling game that runs directly in the browser. Ride through handcrafted countryside paths, pass lakes and windmills, cruise through dense sunflower fields, and discover a fantasy skyline with floating landmarks.
+
+The project is designed as a lightweight web experience powered by **JavaScript**, **Three.js**, **HTML**, and **CSS**, with an emphasis on atmosphere, scenic exploration, and smooth in-browser gameplay.
 
 ## Features
 
-- **Cycling simulation:** pedal, brake, steer and follow the trail in cruise mode.
-- **Scenic 3D world:** streamed terrain, vegetation, villages, lakes and wildlife.
-- **Camera modes:** four selectable views, mouse orbit, zoom and cinematic mode.
-- **Ride dashboard:** speed, distance, minimap and route map.
-- **Audio:** ambient sound, bicycle bell and cinematic music.
-- **Responsive controls:** keyboard, mouse and on-screen touch controls.
-- **Graphics settings:** adjustable fidelity and adaptive rendering quality.
+- 🌻 **Scenic open environments** with sunflower fields, hills, lakes, and village structures.
+- 🚴 **Responsive cycling gameplay** with steering, braking, cruising, and momentum.
+- 🗺️ **HUD and navigation UI** including a minimap and ride information.
+- 🎥 **Cinematic presentation** with strong environmental composition and immersive camera views.
+- 🔊 **Ambient presentation controls** for pause/audio and quick screenshot capture.
+- 🌐 **Static deployment ready** — no backend required.
 
-## Visual gallery
+## Screenshots
 
-![Landscape texture atlases](docs/previews/landscape-atlases.webp)
+### Gameplay preview
 
-Asset previews of the world geometry and landscape textures.
+![Gameplay GIF](docs/assets/gameplay-preview.gif)
+
+### Gallery
+
+| Sunflower trail | Windmill lake |
+|---|---|
+| ![Sunflower trail](docs/assets/sunflower-trail.png) | ![Windmill lake](docs/assets/windmill-lake.png) |
+
+| Rider side view | Rider front view |
+|---|---|
+| ![Rider side](docs/assets/rider-side.png) | ![Rider front](docs/assets/rider-front.png) |
+
+| Fast ride through sunflower fields |
+|---|
+| ![Sunflower fields](docs/assets/sunflower-fields.png) |
 
 ## Controls
 
-| Input | Action |
-| --- | --- |
-| `W` / `S` | Pedal / brake |
+| Key | Action |
+|---|---|
+| `W` | Pedal |
 | `A` / `D` | Steer |
-| `Space` | Cruise control |
-| `C` | Change camera |
-| `V` | Cinema ride |
-| `B` | Ring bell |
-| `M` | Toggle sound |
-| `H` | Hide HUD |
-| `Tab` | Trail map |
-| `Esc` | Pause / resume |
-| `Q` | Graphics settings |
-| Mouse drag / scroll | Look around / zoom |
+| `S` | Brake |
+| `Space` | Cruise |
+| `V` | Cinema mode |
 
-## Technology
+## Tech Stack
 
-- HTML5, CSS and native JavaScript ES modules
-- Three.js r170 (vendored locally)
-- WebGL rendering and custom GLSL shaders
-- Web Audio for sound and music
-- Local WebP textures and gzip-compressed binary geometry
+- **JavaScript**
+- **Three.js**
+- **HTML5**
+- **CSS3**
 
-## Run locally
-
-Use a recent desktop browser with WebGL 2 and `DecompressionStream` support. No package installation or build is required. Serve the repository rather than opening `index.html` via `file://`.
-
-```bash
-python -m http.server 8000
-```
-
-Open <http://localhost:8000/>. On Windows, `py -m http.server 8000` also works. The VS Code Live Server extension is another option.
-
-To check the JavaScript modules (Node.js required):
-
-```bash
-npm run check
-```
-
-## Project structure
+## Project Structure
 
 ```text
 Sunwind/
-├── index.html                 # Game entry point
-├── styles/
-│   └── game.css               # HUD and responsive interface
-├── src/
-│   ├── main.js                # Ordered startup / error handling
-│   ├── assets/                # Mesh catalog, loader and atlas URLs
-│   ├── audio/                 # Ambient audio, bell and music
-│   ├── engine/                # Three.js helpers and cinematic pipeline
-│   ├── game/                  # Session, camera, water and wildlife
-│   ├── rider/                 # Bicycle physics and rider animation
-│   ├── ui/                    # HUD and map
-│   ├── vendor/                # Bundled Three.js
-│   └── world/                 # Terrain, vegetation and world props
-├── assets/
-│   ├── models/meshes.bin      # Gzip-compressed geometry package
-│   └── textures/              # Four WebP texture atlases
-├── docs/previews/             # Game asset previews for README
-├── scripts/check.mjs          # Syntax check
-├── .nojekyll                  # Serve static files as-is on Pages
-└── README.md                  # Project overview and usage
+├─ index.html
+├─ src/
+│  ├─ engine/
+│  ├─ game/
+│  ├─ rider/
+│  ├─ ui/
+│  ├─ world/
+│  └─ assets/
+├─ vendor/
+├─ docs/
+│  └─ assets/
+└─ README.md
 ```
 
-## Deploy to GitHub Pages
+## Run locally
 
-1. Push the repository to GitHub on the `main` branch.
+Because the project uses static assets, it is best served from a local web server.
+
+```bash
+# Option 1
+python -m http.server 8000
+
+# Option 2
+# Use the VS Code Live Server extension
+```
+
+Then open `http://localhost:8000` in your browser.
+
+## Deployment
+
+The project can be deployed directly with **GitHub Pages**.
+
+1. Push the repository to GitHub.
 2. Open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose **main**, then **/ (root)**, and save.
-5. Open the URL GitHub provides. All runtime asset references are relative, so project-subdirectory hosting is supported by the layout.
+3. Set **Source** to **Deploy from a branch**.
+4. Select **main** and **/ (root)**.
+5. Save the configuration.
+
+## Notes
+
+- The GIF in this README was generated from the gameplay video you provided.
+- The selected screenshots were cropped and prepared specifically for repository presentation.
+- If you update visuals later, you can simply replace the files inside `docs/assets/`.
