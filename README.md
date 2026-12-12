@@ -22,104 +22,105 @@
 
 ---
 
-![Sunwind hero](docs/assets/hero-banner.png)
+<a href="https://ahmadessawii06.github.io/Sunwind/">
+  <img src="docs/assets/hero-banner.png" alt="Cycling through Aurelia Valley with sunflower fields, a turquoise lake and a floating castle" width="100%">
+</a>
 
-## Overview
+## Welcome to Aurelia Valley
 
-**Sunwind · Aurelia Valley** is a static 3D cycling game that runs directly in the browser. Ride through handcrafted countryside paths, pass lakes and windmills, cruise through dense sunflower fields, and discover a fantasy skyline with floating landmarks.
+A winding road, a bicycle, and a valley worth exploring. Ride past sunflower fields and quiet windmills, follow the lakeside trails, or take in the floating castle above the mountains. There is no rush — enjoy the ride at your own pace.
 
-The project is designed as a lightweight web experience powered by **JavaScript**, **Three.js**, **HTML**, and **CSS**, with an emphasis on atmosphere, scenic exploration, and smooth in-browser gameplay.
+<h2 id="features">✨ Features</h2>
 
-## Features
+| | |
+| :--- | :--- |
+| 🌻 **The Valley** | Sunflower fields, winding trails, lakes, windmills and fantasy landmarks. |
+| 🚲 **The Ride** | Pedal, steer, brake and cruise with responsive cycling physics. |
+| 🎥 **Cinema Mode** | Switch to a cinematic camera for a different perspective on the valley. |
+| 🧭 **Navigation** | Keep track of your speed, distance and position with the in-game HUD and minimap. |
+| 🎧 **Atmosphere** | Ambient audio, animated scenery and a lively countryside. |
 
-- 🌻 **Scenic open environments** with sunflower fields, hills, lakes, and village structures.
-- 🚴 **Responsive cycling gameplay** with steering, braking, cruising, and momentum.
-- 🗺️ **HUD and navigation UI** including a minimap and ride information.
-- 🎥 **Cinematic presentation** with strong environmental composition and immersive camera views.
-- 🔊 **Ambient presentation controls** for pause/audio and quick screenshot capture.
-- 🌐 **Static deployment ready** — no backend required.
+<h2 id="screenshots">📸 Screenshots</h2>
 
-## Screenshots
+<table>
+  <tr>
+    <td width="50%"><img src="docs/assets/sunflower-trail.png" alt="Cycling along a sunflower-lined trail" width="100%"></td>
+    <td width="50%"><img src="docs/assets/rider-side.png" alt="Cinematic side view of the cyclist by the lake" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Sunflower trails</sub></td>
+    <td align="center"><sub>Cinema mode</sub></td>
+  </tr>
+</table>
 
-### Gameplay preview
-
-![Gameplay GIF](docs/assets/gameplay-preview.gif)
-
-### Gallery
-
-| Sunflower trail | Windmill lake |
-|---|---|
-| ![Sunflower trail](docs/assets/sunflower-trail.png) | ![Windmill lake](docs/assets/windmill-lake.png) |
-
-| Rider side view | Rider front view |
-|---|---|
-| ![Rider side](docs/assets/rider-side.png) | ![Rider front](docs/assets/rider-front.png) |
-
-| Fast ride through sunflower fields |
-|---|
-| ![Sunflower fields](docs/assets/sunflower-fields.png) |
-
-## Controls
+<h2 id="controls">🎮 Controls</h2>
 
 | Key | Action |
-|---|---|
-| `W` | Pedal |
-| `A` / `D` | Steer |
-| `S` | Brake |
-| `Space` | Cruise |
-| `V` | Cinema mode |
+| :---: | :--- |
+| <kbd>W</kbd> | Pedal |
+| <kbd>A</kbd> <kbd>D</kbd> | Steer |
+| <kbd>S</kbd> | Brake |
+| <kbd>Space</kbd> | Cruise |
+| <kbd>V</kbd> | Cinema mode |
 
-## Tech Stack
+## 🛠️ Built with
 
-- **JavaScript**
-- **Three.js**
-- **HTML5**
-- **CSS3**
+<p>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-20232A?style=flat-square&amp;logo=threedotjs&amp;logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&amp;logo=github&amp;logoColor=white">
+</p>
 
-## Project Structure
+Sunwind runs entirely in the browser, with no backend or build step required.
+
+<details>
+<summary><strong>Project structure</strong></summary>
 
 ```text
 Sunwind/
-├─ index.html
-├─ src/
-│  ├─ engine/
-│  ├─ game/
-│  ├─ rider/
-│  ├─ ui/
-│  ├─ world/
-│  └─ assets/
-├─ vendor/
-├─ docs/
-│  └─ assets/
-└─ README.md
+├── assets/
+│   ├── models/
+│   └── textures/
+├── docs/
+│   └── assets/
+├── scripts/
+├── src/
+│   ├── assets/
+│   ├── audio/
+│   ├── engine/
+│   ├── game/
+│   ├── rider/
+│   ├── ui/
+│   ├── vendor/
+│   ├── world/
+│   └── main.js
+├── styles/
+├── index.html
+├── package.json
+└── README.md
 ```
 
-## Run locally
+</details>
 
-Because the project uses static assets, it is best served from a local web server.
+<h2 id="run-locally">🚀 Run locally</h2>
+
+Clone the repository and start a local HTTP server:
 
 ```bash
-# Option 1
+git clone https://github.com/ahmadessawii06/Sunwind.git
+cd Sunwind
 python -m http.server 8000
-
-# Option 2
-# Use the VS Code Live Server extension
 ```
 
-Then open `http://localhost:8000` in your browser.
+Open [localhost:8000](http://localhost:8000) in your browser. Alternatively, open `index.html` using the VS Code Live Server extension.
 
-## Deployment
+For static hosting, deploy the `main` branch from `/ (root)` using GitHub Pages.
 
-The project can be deployed directly with **GitHub Pages**.
+---
 
-1. Push the repository to GitHub.
-2. Open **Settings → Pages**.
-3. Set **Source** to **Deploy from a branch**.
-4. Select **main** and **/ (root)**.
-5. Save the configuration.
-
-## Notes
-
-- The GIF in this README was generated from the gameplay video you provided.
-- The selected screenshots were cropped and prepared specifically for repository presentation.
-- If you update visuals later, you can simply replace the files inside `docs/assets/`.
+<p align="center">
+  🌻 <strong>Enjoy the ride.</strong><br>
+  <a href="https://ahmadessawii06.github.io/Sunwind/">Explore Aurelia Valley →</a>
+</p>
