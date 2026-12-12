@@ -115,14 +115,7 @@ Sunwind/
 
 </details>
 
-<details>
-<summary><b>🌐 Deploy to GitHub Pages</b></summary>
 
-1. Open **Settings → Pages**.
-2. Set **Source** to **Deploy from a branch**.
-3. Select **main** and **/ (root)**, then save.
-
-</details>
 
 <br>
 
